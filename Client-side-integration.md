@@ -24,7 +24,7 @@ To integrate the form into your web application, you'll need:
 
 ### Installation
 
-1. Download the HTML, CSS, and JavaScript files from : https://github.com/abirajames/login-registration-form)
+1. Download the HTML, CSS, and JavaScript files from : https://github.com/Jamesabira/Open-CV.wiki.git
 
 2. Add these files to your web application's project directory.
 
